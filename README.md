@@ -149,6 +149,7 @@ If you spot an optimization or a cleaner way to handle an edge case, PRs are alw
 ## Binary Search
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/ankita-mondal28/leetcode-solutions/tree/master/1201-ugly-number-iii) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/ankita-mondal28/leetcode-solutions/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3312-sorted-gcd-pair-queries](https://github.com/ankita-mondal28/leetcode-solutions/tree/master/3312-sorted-gcd-pair-queries) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/ankita-mondal28/leetcode-solutions/tree/master/3501-maximize-active-section-with-trade-ii) |
@@ -187,6 +188,7 @@ If you spot an optimization or a cleaner way to handle an edge case, PRs are alw
 | ------- |
 | [0628-maximum-product-of-three-numbers](https://github.com/ankita-mondal28/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/ankita-mondal28/leetcode-solutions/tree/master/0877-stone-game) |
+| [1201-ugly-number-iii](https://github.com/ankita-mondal28/leetcode-solutions/tree/master/1201-ugly-number-iii) |
 | [1406-stone-game-iii](https://github.com/ankita-mondal28/leetcode-solutions/tree/master/1406-stone-game-iii) |
 | [1872-stone-game-viii](https://github.com/ankita-mondal28/leetcode-solutions/tree/master/1872-stone-game-viii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/ankita-mondal28/leetcode-solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -231,6 +233,7 @@ If you spot an optimization or a cleaner way to handle an edge case, PRs are alw
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/ankita-mondal28/leetcode-solutions/tree/master/1201-ugly-number-iii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/ankita-mondal28/leetcode-solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/ankita-mondal28/leetcode-solutions/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3312-sorted-gcd-pair-queries](https://github.com/ankita-mondal28/leetcode-solutions/tree/master/3312-sorted-gcd-pair-queries) |
@@ -245,6 +248,7 @@ If you spot an optimization or a cleaner way to handle an edge case, PRs are alw
 ## Combinatorics
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/ankita-mondal28/leetcode-solutions/tree/master/1201-ugly-number-iii) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/ankita-mondal28/leetcode-solutions/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3312-sorted-gcd-pair-queries](https://github.com/ankita-mondal28/leetcode-solutions/tree/master/3312-sorted-gcd-pair-queries) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/ankita-mondal28/leetcode-solutions/tree/master/3518-smallest-palindromic-rearrangement-ii) |
@@ -302,4 +306,20 @@ If you spot an optimization or a cleaner way to handle an edge case, PRs are alw
 |  |
 | ------- |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/ankita-mondal28/leetcode-solutions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/ankita-mondal28/leetcode-solutions/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/ankita-mondal28/leetcode-solutions/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/ankita-mondal28/leetcode-solutions/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/ankita-mondal28/leetcode-solutions/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
