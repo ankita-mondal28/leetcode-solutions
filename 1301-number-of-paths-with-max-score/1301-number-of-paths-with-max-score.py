@@ -1,52 +1,41 @@
 class Solution:
     def pathsWithMaxScore(self, board: list[str]) -> list[int]:
-        n = len(board)
         MOD = 10**9 + 7
+        n = len(board)
         
-        # max_score[r][c] will store the maximum sum to reach (r, c)
-        # Initialize with -1 to indicate unreachability
+        # max_score[r][c] stores the max score from 'E' to (r, c); -1 means unreachable
         max_score = [[-1] * n for _ in range(n)]
+        ways = [[0] * n for _ in range(n)]
         
-        # path_count[r][c] will store the number of paths achieving that maximum sum
-        path_count = [[0] * n for _ in range(n)]
+        max_score[0][0] = 0
+        ways[0][0] = 1
         
-        # Base case: Starting point 'S' at the bottom-right corner
-        max_score[n - 1][n - 1] = 0
-        path_count[n - 1][n - 1] = 1
-        
-        # Fill the DP table from bottom to top, right to left
-        for r in range(n - 1, -1, -1):
-            for c in range(n - 1, -1, -1):
-                # Skip obstacles and the starting cell itself
-                if board[r][c] == 'X' or (r == n - 1 and c == n - 1):
+        for r in range(n):
+            for c in range(n):
+                if (r == 0 and c == 0) or board[r][c] == 'X':
                     continue
                 
-                # Check three possible incoming transitions
-                # (down, right, down-right)
-                directions = [(r + 1, c), (r, c + 1), (r + 1, c + 1)]
-                best_score = -1
-                ways = 0
+                best_prev = -1
+                # Check top, left, and top-left neighbors
+                for dr, dc in ((-1, 0), (0, -1), (-1, -1)):
+                    nr, nc = r + dr, c + dc
+                    if 0 <= nr < n and 0 <= nc < n and max_score[nr][nc] != -1:
+                        best_prev = max(best_prev, max_score[nr][nc])
                 
-                for nr, nc in directions:
-                    if nr < n and nc < n and max_score[nr][nc] != -1:
-                        if max_score[nr][nc] > best_score:
-                            best_score = max_score[nr][nc]
-                            ways = path_count[nr][nc]
-                        elif max_score[nr][nc] == best_score:
-                            ways = (ways + path_count[nr][nc]) % MOD
+                if best_prev == -1:
+                    continue
                 
-                # If at least one valid incoming path was found
-                if best_score != -1:
-                    # Calculate the current cell's value
-                    current_val = 0
-                    if board[r][c].isdigit():
-                        current_val = int(board[r][c])
-                    
-                    max_score[r][c] = best_score + current_val
-                    path_count[r][c] = ways
-                    
-        # If the destination 'E' at (0, 0) is unreachable, return [0, 0]
-        if max_score[0][0] == -1:
+                total_ways = 0
+                for dr, dc in ((-1, 0), (0, -1), (-1, -1)):
+                    nr, nc = r + dr, c + dc
+                    if 0 <= nr < n and 0 <= nc < n and max_score[nr][nc] == best_prev:
+                        total_ways = (total_ways + ways[nr][nc]) % MOD
+                
+                val = 0 if board[r][c] == 'S' else int(board[r][c])
+                max_score[r][c] = best_prev + val
+                ways[r][c] = total_ways
+                
+        if max_score[n - 1][n - 1] == -1:
             return [0, 0]
             
-        return [max_score[0][0], path_count[0][0]]
+        return [max_score[n - 1][n - 1], ways[n - 1][n - 1]]
