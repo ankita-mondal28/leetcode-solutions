@@ -1,5 +1,4 @@
 class Solution:
-    def arrayRankTransform(self, arr: List[int]) -> List[int]:
-        sorted_unique = sorted(set(arr))
-        rank_map = {num: rank for rank, num in enumerate(sorted_unique, 1)}
-        return [rank_map[num] for num in arr]
+    def arrayRankTransform(self, arr: list[int]) -> list[int]:
+        rank_map = {val: rank for rank, val in enumerate(sorted(set(arr)), start=1)}
+        return [rank_map[x] for x in arr]
