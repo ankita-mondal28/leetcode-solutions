@@ -45,6 +45,7 @@ If you spot an optimization or a cleaner way to handle an edge case, PRs are alw
 | [2029-stone-game-ix](https://github.com/ankita-mondal28/leetcode-solutions/tree/master/2029-stone-game-ix) |
 | [2097-valid-arrangement-of-pairs](https://github.com/ankita-mondal28/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/ankita-mondal28/leetcode-solutions/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
+| [2256-minimum-average-difference](https://github.com/ankita-mondal28/leetcode-solutions/tree/master/2256-minimum-average-difference) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/ankita-mondal28/leetcode-solutions/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/ankita-mondal28/leetcode-solutions/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/ankita-mondal28/leetcode-solutions/tree/master/3286-find-a-safe-walk-through-a-grid) |
@@ -220,6 +221,7 @@ If you spot an optimization or a cleaner way to handle an edge case, PRs are alw
 |  |
 | ------- |
 | [1872-stone-game-viii](https://github.com/ankita-mondal28/leetcode-solutions/tree/master/1872-stone-game-viii) |
+| [2256-minimum-average-difference](https://github.com/ankita-mondal28/leetcode-solutions/tree/master/2256-minimum-average-difference) |
 | [3312-sorted-gcd-pair-queries](https://github.com/ankita-mondal28/leetcode-solutions/tree/master/3312-sorted-gcd-pair-queries) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/ankita-mondal28/leetcode-solutions/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 ## Two Pointers
