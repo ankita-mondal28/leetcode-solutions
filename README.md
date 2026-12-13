@@ -98,6 +98,7 @@ If you spot an optimization or a cleaner way to handle an edge case, PRs are alw
 | [0008-string-to-integer-atoi](https://github.com/ankita-mondal28/leetcode-solutions/tree/master/0008-string-to-integer-atoi) |
 | [1202-smallest-string-with-swaps](https://github.com/ankita-mondal28/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/ankita-mondal28/leetcode-solutions/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [1844-replace-all-digits-with-characters](https://github.com/ankita-mondal28/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/ankita-mondal28/leetcode-solutions/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ankita-mondal28/leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/ankita-mondal28/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
